@@ -1,0 +1,5 @@
+Plaintext
+0.2
+Novidades da Versão 0.2:
+- Sistema de atualizações automáticas via nuvem ativado!
+- Melhorias de desempenho e correções gerais.
