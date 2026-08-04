@@ -1,4 +1,4 @@
-0.2
-Novidades da Versão 0.2:
-- Sistema de atualizações automáticas via nuvem ativado!
+0.4
+Novidades da Versão 0.4:
+-melhorei a rud
 - Melhorias de desempenho e correções gerais.
