@@ -1,4 +1,4 @@
-0.4
-Novidades da Versão 0.4:
--melhorei a rud
-- Melhorias de desempenho e correções gerais.
+0.45
+Novidades da Versão 0.45:
+-Adicionei novas coisas no mapa
+- Correções de bugs.
